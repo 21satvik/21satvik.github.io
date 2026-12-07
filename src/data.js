@@ -15,7 +15,7 @@ export const SITE = {
 
 export const HERO = {
   headline: ["I turn data", "into decisions."],
-  sub: "I build AI systems, the engineering that runs them, and the analysis that checks they worked. MSc Business Analytics, UCD Dublin. Graduating 2026, based in Dublin.",
+  sub: "I build AI systems, the engineering that runs them, and the analysis that checks they worked. MSc Business Analytics, UCD Dublin. Graduated 2026, based in Dublin.",
 };
 
 export const ABOUT = {
@@ -23,11 +23,11 @@ export const ABOUT = {
   paragraphs: [
     "I started in software engineering — production work at Samsung R&D, research at McGill, mobile apps — and I never stopped. Most of what I build now is AI systems: agents with typed tools instead of improvised SQL, an auditor that scores an agent's claims against the data it actually retrieved, a multiplayer game with a self-play opponent behind it.",
     "The analytics came from wanting to know whether any of it worked. UCD's MSc in Business Analytics gave me the methods — event studies, model validation, multi-criteria scoring — and they are the same discipline as evaluating an AI system. Neither lets you believe a number before you have checked where it came from.",
-    "Based in Dublin, graduating in 2026, and interested in AI engineering, software and analytics roles alike.",
+    "Based in Dublin, graduated in 2026, and interested in AI engineering, software and analytics roles alike.",
   ],
   facts: [
     { label: "Based in",    value: "Dublin, Ireland" },
-    { label: "Currently",   value: "MSc Business Analytics, UCD" },
+    { label: "Education",   value: "MSc Business Analytics, UCD" },
     { label: "Previously",  value: "Samsung · McGill · Canverro" },
     { label: "Looking for", value: "AI Engineering · Software · Analytics" },
   ],
@@ -61,10 +61,10 @@ export const RECOMMENDATIONS = [
 ];
 
 export const STATS = [
-  { num: "3.83/4.2",   label: "Business Analytics at UCD" },
+  { num: "3.87/4.2",   label: "Business Analytics at UCD" },
   { num: "9.08/10",    label: "Computer Science at SRM" },
   { num: "3",  label: "Countries worked in" },
-  { num: "2026", label: "Graduating in" },
+  { num: "2026", label: "Graduated" },
 ];
 
 export const EXPERIENCE = [
@@ -337,8 +337,8 @@ export const EDUCATION = [
     logo: "/images/ucd.jpeg",
     sub: "Smurfit Graduate Business School",
     degree: "MSc Business Analytics",
-    period: "2025 – 2026",
-    grade: "3.83 GPA",
+    period: "Sep 2025 – Sep 2026",
+    grade: "3.87 GPA",
     honour: "1st Class Honours",
     highlights: ["Statistical Methods — A+", "Optimisation in Business — A", "Programming for Analytics — A"],
     note: "Top of cohort.",
@@ -429,7 +429,7 @@ export const ACHIEVEMENTS = [
   },
   {
     tag: "GPA",
-    title: "3.83 GPA · 1st Class Honours",
+    title: "3.87 GPA · 1st Class Honours",
     description: "Achieved 1st Class Honours in MSc Business Analytics at UCD Smurfit, with an A+ in Statistical Methods and A grades across core modules.",
     issuer: "University College Dublin",
     year: "2026",
