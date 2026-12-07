@@ -183,7 +183,7 @@ export default function Projects() {
             <SR>
               <span className="eyebrow">Projects</span>
               <h1 className="proj-title">Selected<em>work.</em></h1>
-              <p className="proj-sub">Seven projects. The technical range of an engineer, applied to business problems.</p>
+              <p className="proj-sub">{PROJECTS.length} projects. AI systems, the engineering that runs them, and the analysis that checks they worked.</p>
             </SR>
           </div>
         </section>
@@ -207,9 +207,11 @@ export default function Projects() {
                         </div>
                       </div>
                       <div className="proj-card-left-bottom">
-                        <a href={p.link} target="_blank" rel="noopener noreferrer" className="proj-left-link">
-                          ↗ {p.linkLabel}
-                        </a>
+                        {p.link && (
+                          <a href={p.link} target="_blank" rel="noopener noreferrer" className="proj-left-link">
+                            ↗ {p.linkLabel}
+                          </a>
+                        )}
                         {p.report && (
                           <a href={p.report} target="_blank" rel="noopener noreferrer" className="proj-left-link">
                             ↗ Report

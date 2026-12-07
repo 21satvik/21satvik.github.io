@@ -15,21 +15,21 @@ export const SITE = {
 
 export const HERO = {
   headline: ["I turn data", "into decisions."],
-  sub: "Analytics & Consultancy — from raw pipelines to the boardroom slide. MSc Business Analytics, UCD Dublin. Graduating 2026. Open to data analyst and strategy roles.",
+  sub: "I build AI systems, the engineering that runs them, and the analysis that checks they worked. MSc Business Analytics, UCD Dublin. Graduating 2026, based in Dublin.",
 };
 
 export const ABOUT = {
-  opening: "Engineer turned analyst. I like understanding why things work, not just making them work.",
+  opening: "Engineer and analyst. I like understanding why things work, not just making them work.",
   paragraphs: [
-    "I have a background in software engineering — real production work at Samsung R&D, research at McGill, mobile apps. Over time I found myself more drawn to the business questions behind the technical ones: what does this data actually mean, and what should we do about it.",
-    "That led me to UCD's MSc in Business Analytics, where I've been applying that engineering mindset to data, strategy, and decision-making. I'm comfortable working across both technical and business teams, which tends to be where the most interesting problems live.",
-    "Currently based in Dublin, graduating in 2026, and looking for roles in data analytics or strategy.",
+    "I started in software engineering — production work at Samsung R&D, research at McGill, mobile apps — and I never stopped. Most of what I build now is AI systems: agents with typed tools instead of improvised SQL, an auditor that scores an agent's claims against the data it actually retrieved, a multiplayer game with a self-play opponent behind it.",
+    "The analytics came from wanting to know whether any of it worked. UCD's MSc in Business Analytics gave me the methods — event studies, model validation, multi-criteria scoring — and they are the same discipline as evaluating an AI system. Neither lets you believe a number before you have checked where it came from.",
+    "Based in Dublin, graduating in 2026, and interested in AI engineering, software and analytics roles alike.",
   ],
   facts: [
     { label: "Based in",    value: "Dublin, Ireland" },
     { label: "Currently",   value: "MSc Business Analytics, UCD" },
     { label: "Previously",  value: "Samsung · McGill · Canverro" },
-    { label: "Looking for", value: "Data Analyst · Strategy roles in tech or finance" },
+    { label: "Looking for", value: "AI Engineering · Software · Analytics" },
   ],
 };
 
@@ -139,6 +139,20 @@ export const EXPERIENCE = [
 
 export const PROJECTS = [
   {
+    slug: "panopticon",
+    name: "panopticon",
+    tagline: "The dangerous answer is the confident wrong one. This catches those.",
+    year: "2026",
+    status: "Complete",
+    category: "LLM Observability · AI Evaluation",
+    description: "An observability layer for LLM agents. An @observe decorator wraps each agent call and streams a trace to an ingestion service, with no change to the agent's own code. An LLM-as-judge auditor then pulls out every factual claim the agent made and scores each one twice, separately: confidence, meaning how assertively it was stated, and accuracy, measured against the yfinance data the agent actually retrieved. A Next.js dashboard renders sessions and a per-trace claim breakdown.",
+    challenge: "Averaging hides the thing that matters. An agent that gets nine claims right and states the tenth one — wrong — with complete confidence scores well on any mean, and it is the tenth claim that costs someone money. Grading a response as a whole could never surface it.",
+    outcome: "Confidence and accuracy sit on separate axes, which makes a danger zone definable: confidence above 0.7 with accuracy below 0.4. A single claim landing there returns a BLOCK verdict for the whole response, so one confident unsupported claim stops it instead of being averaged away against the correct ones.",
+    tags: ["Python", "Next.js", "React", "TypeScript", "LLM-as-judge", "AI Evaluation", "Observability"],
+    link: "https://github.com/21satvik/panopticon",
+    linkLabel: "GitHub",
+  },
+  {
     slug: "revenue-manager-agent",
     name: "Revenue Manager Agent",
     tagline: "An AI revenue analyst that can't make up a number.",
@@ -151,6 +165,46 @@ export const PROJECTS = [
     tags: ["Python", "LangChain Deep Agents", "PostgreSQL", "MCP", "FastAPI", "Agentic AI"],
     link: "https://github.com/21satvik/revenue-manager-agent",
     linkLabel: "GitHub",
+  },
+  {
+    slug: "robo-league",
+    name: "Robo League",
+    tagline: "766 players in five weeks. Every simultaneous turn resolved in about 21 ms.",
+    year: "2026",
+    status: "Active",
+    category: "Real-Time Systems · Game Engineering",
+    description: "A multiplayer physics soccer game, played in the browser and as a Discord Activity. A deterministic physics engine behind a server-authoritative WebSocket game server, with accounts through Discord and Google sign-in, friends, matchmaking, tournaments, replays and in-browser video clips on a SQLite backend. It runs on separate beta and production servers with versioned releases, one-step rollback and off-site backups.",
+    challenge: "Both players move at once, so the server cannot just apply whoever arrives first. It has to collect both plans, resolve them against the same physics, and be quick enough that nobody notices they were waiting — while never letting one player's hidden plan reach the other player's client.",
+    outcome: "766 registered players in the first five weeks. A crowded simultaneous turn resolves in about 21 ms. Move validation and per-player visibility are enforced server-side, so a hidden plan is never sent to the opponent to begin with.",
+    tags: ["TypeScript", "Node.js", "WebSockets", "three.js", "SQLite", "Oracle Cloud", "Discord Activity"],
+    link: "https://goroboleague.com",
+    linkLabel: "Play",
+  },
+  {
+    slug: "robo-league-bots",
+    name: "Robo League Bots",
+    tagline: "Taught it by letting it play itself, then checked it against real goals.",
+    year: "2026",
+    status: "Active",
+    category: "Reinforcement Learning · Game AI",
+    description: "The game's AI opponent, served to every player as its own service. A simulation-based search with opponent modelling and mixed-strategy move selection, a policy network trained on self-play, and a PyTorch value-network pipeline using n-step targets with the validation split taken by match rather than by position. The physics engine was ported to Rust to make the search affordable.",
+    challenge: "Self-play only tells you the bot beat its previous self. It does not tell you whether it beats people, and the two come apart: a bot can learn to exploit its own habits and then lose to a human who does not share them.",
+    outcome: "The policy network beat the previous version 239–161 over 400 evaluation matches. Separately, an opponent model trained on recorded human matches was benchmarked against 230 real player goals from the beta, stopping 59% of them against the earlier 54%. The Rust physics port ran 3.4× faster and was verified to match the TypeScript engine exactly.",
+    tags: ["Python", "PyTorch", "Rust", "TypeScript", "Reinforcement Learning", "Self-Play", "Opponent Modelling"],
+    link: "https://goroboleague.com",
+    linkLabel: "Play",
+  },
+  {
+    slug: "model-validation-scorecard",
+    name: "Model Validation Scorecard",
+    tagline: "Which fraud model is better? It depends entirely on what you plan to do with it.",
+    year: "2026",
+    status: "Complete",
+    category: "Model Risk · MSc Capstone with Grant Thornton",
+    description: "A use-case weighted validation scorecard for fraud models, built with Grant Thornton's Quantitative Risk practice. Five scored factors on 1–6 scales translate SR 26-2's three pillars into something comparable, with pass/fail gating before aggregation, AHP pairwise weighting checked for consistency, and a weighted-sum roll-up. Benchmark and challenger were trained on 590,540 IEEE-CIS transactions using time-ordered splits.",
+    challenge: "At 3.5% fraud prevalence AUROC flatters everything, so the accuracy factor had to be built on normalised average precision instead, with a logit confidence interval gated against sample prevalence. The sponsor also wanted PCA-anonymised features, which leave SHAP output unreadable to the very reviewers who have to sign the model off.",
+    outcome: "The ranking reverses with deployment context: XGBoost 3.98 against logistic 3.02 for automated detection, logistic 4.74 against XGBoost 2.89 for pattern investigation. Both rankings survive sensitivity testing, with no single weight change under 23 percentage points able to flip either one. The challenger reached 0.507 normalised average precision against the benchmark's 0.397.",
+    tags: ["Python", "scikit-learn", "XGBoost", "SHAP", "AHP", "Model Risk", "Validation"],
   },
   {
     slug: "busconnects",
@@ -271,9 +325,10 @@ export const ACCESSIBILITY = {
 };
 
 export const SKILLS = {
-  Languages:  ["Python", "SQL", "Java", "Go", "JavaScript", "Dart", "Swift", "NoSQL"],
-  Tools:      ["Tableau", "Power BI", "Excel", "AWS", "Docker", "Firebase", "GitHub", "Linux"],
-  Analytics:  ["XGBoost", "Scikit-learn", "Predictive Modelling", "Linear Programming", "RAG", "Agentic AI", "Time Series", "Statistical Methods"],
+  "AI / LLM":  ["RAG", "LangChain", "LangGraph", "MCP", "LLM-as-judge", "Agentic AI", "PyTorch", "Evaluation"],
+  Languages:   ["Python", "TypeScript", "SQL", "Go", "Rust", "Java", "Swift", "Dart"],
+  Engineering: ["FastAPI", "Node.js", "PostgreSQL", "Docker", "AWS", "GitHub Actions", "WebSockets", "Linux"],
+  Analytics:   ["XGBoost", "Scikit-learn", "Statistical Methods", "Time Series", "Linear Programming", "Tableau", "Power BI", "Predictive Modelling"],
 };
 
 export const EDUCATION = [

@@ -299,21 +299,20 @@ const css = `
 }
 `;
 
-const STRIP = [
-  "Python", "SQL", "Machine Learning", "RAG", "Agentic AI",
-  "Tableau", "Power BI", "PostgreSQL", "Go", "Flutter",
-  "Business Analysis", "Research", "Computer Vision", "NLP",
-  "Data Analysis", "Microservices", "REST APIs", "Git", "Linux", "AWS",
-  "Python", "SQL", "Machine Learning", "RAG", "Agentic AI",
-  "Tableau", "Power BI", "PostgreSQL", "Go", "Flutter",
-  "Business Analysis", "Research", "Computer Vision", "NLP",
-  "Data Analysis", "Microservices", "REST APIs", "Git", "Linux", "AWS",
+const STRIP_ITEMS = [
+  "Python", "TypeScript", "RAG", "LangChain", "Agentic AI",
+  "PyTorch", "FastAPI", "PostgreSQL", "Rust", "Go",
+  "SQL", "Machine Learning", "Evaluation", "Microservices",
+  "REST APIs", "Tableau", "Power BI", "Docker", "Linux", "AWS",
 ];
+
+// duplicated so the marquee loops without a visible seam
+const STRIP = [...STRIP_ITEMS, ...STRIP_ITEMS];
 
 const PHRASES = [
   "decisions.",
-  "stories.",
-  "strategy.",
+  "systems.",
+  "answers you can check.",
   "arguments.",
   "clarity.",
 ];
