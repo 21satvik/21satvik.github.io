@@ -50,13 +50,13 @@ const css = `
   padding-top: 1.4rem; border-top: 1px solid var(--border);
   margin-top: auto;
 }
-/* Avatar circle — shown when photo available */
+/* Avatar circle - shown when photo available */
 .rec-avatar {
   width: 38px; height: 38px; border-radius: 50%; flex-shrink: 0;
   object-fit: cover; object-position: center top;
   border: 1.5px solid var(--a-border);
 }
-/* Org logo fallback — shown when no photo */
+/* Org logo fallback - shown when no photo */
 .rec-logo-wrap {
   width: 38px; height: 38px; flex-shrink: 0;
   background: white; border-radius: 8px;

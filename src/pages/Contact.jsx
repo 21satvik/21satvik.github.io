@@ -69,7 +69,7 @@ const css = `
 `;
 
 export default function Contact() {
-  useEffect(() => { document.title = "Satvik Kumar — Contact"; }, []);
+  useEffect(() => { document.title = "Satvik Kumar · Contact"; }, []);
   const isMobile = useIsMobile();
   const emailHref = isMobile ? `mailto:${SITE.email}` : `https://mail.google.com/mail/?view=cm&to=${SITE.email}`;
 
@@ -104,7 +104,7 @@ export default function Contact() {
             <div className="contact-body">
               <SR delay={80}>
                 <div>
-                  <p>Open to roles in analytics, strategy, and data science — especially where technical and business thinking need to meet.</p>
+                  <p>Open to roles in AI engineering, software and analytics, especially where building something and checking it works are the same job.</p>
                   <p>If you're working on something interesting, reach out. I respond to emails.</p>
                 </div>
               </SR>

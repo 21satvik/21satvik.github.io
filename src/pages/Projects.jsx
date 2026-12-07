@@ -34,7 +34,7 @@ const css = `
 }
 .proj-card:hover::before { transform: scaleY(1); }
 
-/* Left — number column */
+/* Left - number column */
 .proj-card-left {
   display: flex; flex-direction: column; align-items: center;
   justify-content: flex-start; padding: 2.2rem 1.2rem;
@@ -70,7 +70,7 @@ const css = `
 .proj-sdot.active { background: #4ade80; box-shadow: 0 0 8px #4ade80; animation: pulseDot 2.5s ease-in-out infinite; }
 .proj-sdot.done { background: var(--muted2); }
 
-/* Right — all content */
+/* Right - all content */
 .proj-card-right { padding: 2.2rem 2.5rem; }
 
 .proj-name {
@@ -84,7 +84,7 @@ const css = `
 }
 .proj-card-divider { height: 1px; background: var(--border); margin-bottom: 1.5rem; }
 
-/* Body — single col now that links are in left panel */
+/* Body - single col now that links are in left panel */
 .proj-body { display: grid; grid-template-columns: 1fr 300px; gap: 2.5rem; align-items: start; }
 
 .proj-desc { font-size: 1rem; color: var(--muted); line-height: 1.85; margin-top: 1.2rem; margin-bottom: 0; }
@@ -164,7 +164,7 @@ const css = `
 `;
 
 export default function Projects() {
-  useEffect(() => { document.title = "Satvik Kumar — Projects"; }, []);
+  useEffect(() => { document.title = "Satvik Kumar · Projects"; }, []);
   const { hash } = useLocation();
   useEffect(() => {
     if (hash) {

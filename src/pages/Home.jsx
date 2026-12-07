@@ -123,7 +123,7 @@ const css = `
 .h-proj-arrow { font-size: 1.1rem; color: var(--muted2); flex-shrink: 0; transition: transform 0.2s, color 0.2s; }
 .h-proj-row:hover .h-proj-arrow { transform: translate(3px,-3px); color: var(--a); }
 
-/* Experience big cards — removed, now on Work page */
+/* Experience big cards - removed, now on Work page */
 
 /* Worked with */
 .h-worked-with {
@@ -238,7 +238,7 @@ const css = `
 .h-footer-cta-txt { font-family: var(--serif); font-style: italic; font-size: clamp(1.4rem,3vw,1.9rem); color: var(--muted); }
 .h-footer-cta-txt span { color: var(--text); }
 
-/* Mobile photo+badge row — hidden on desktop */
+/* Mobile photo+badge row - hidden on desktop */
 .h-hero-top-row {
   display: none;
 }

@@ -30,7 +30,7 @@ const css = `
 }
 .work-card:hover::before { transform: scaleY(1); }
 
-/* Left — logo + meta */
+/* Left - logo + meta */
 .work-card-left {
   display: flex; flex-direction: column; align-items: center;
   justify-content: center; padding: 3.5rem 2rem;
@@ -61,7 +61,7 @@ const css = `
   color: var(--muted2); white-space: nowrap; display: block;
 }
 
-/* Right — all content */
+/* Right - all content */
 .work-card-right { padding: 3.5rem 3.5rem; display: flex; flex-direction: column; gap: 2rem; }
 
 /* Header */
@@ -174,7 +174,7 @@ function WorkLogo({ logo, company }) {
 }
 
 export default function Work() {
-  useEffect(() => { document.title = "Satvik Kumar — Work"; }, []);
+  useEffect(() => { document.title = "Satvik Kumar · Work"; }, []);
   return (
     <>
       <style>{css}</style>

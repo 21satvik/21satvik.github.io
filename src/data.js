@@ -1,5 +1,5 @@
 // ─────────────────────────────────────────────────────────────────────────────
-// DATA — edit here to update the entire site
+// DATA - edit here to update the entire site
 // ─────────────────────────────────────────────────────────────────────────────
 
 export const SITE = {
@@ -21,8 +21,8 @@ export const HERO = {
 export const ABOUT = {
   opening: "Engineer and analyst. I like understanding why things work, not just making them work.",
   paragraphs: [
-    "I started in software engineering — production work at Samsung R&D, research at McGill, mobile apps — and I never stopped. Most of what I build now is AI systems: agents with typed tools instead of improvised SQL, an auditor that scores an agent's claims against the data it actually retrieved, a multiplayer game with a self-play opponent behind it.",
-    "The analytics came from wanting to know whether any of it worked. UCD's MSc in Business Analytics gave me the methods — event studies, model validation, multi-criteria scoring — and they are the same discipline as evaluating an AI system. Neither lets you believe a number before you have checked where it came from.",
+    "I started in software engineering: production work at Samsung R&D, research at McGill, mobile apps. I never stopped. Most of what I build now is AI systems: agents with typed tools instead of improvised SQL, an auditor that scores an agent's claims against the data it actually retrieved, a multiplayer game with a self-play opponent behind it.",
+    "The analytics came from wanting to know whether any of it worked. UCD's MSc in Business Analytics gave me the methods: event studies, model validation, multi-criteria scoring. They are the same discipline as evaluating an AI system. Neither lets you believe a number before you have checked where it came from.",
     "Based in Dublin, graduated in 2026, and interested in AI engineering, software and analytics roles alike.",
   ],
   facts: [
@@ -75,7 +75,7 @@ export const EXPERIENCE = [
     dept: "Business Analytics",
     period: "Jan 2026 – Present",
     location: "Dublin",
-    description: "Alongside my MSc, I tutor undergraduate students through analytics projects — covering everything from statistical methods to translating model outputs into business recommendations.",
+    description: "Alongside my MSc, I tutor undergraduate students through analytics projects, covering everything from statistical methods to translating model outputs into business recommendations.",
     bullets: [
       "Mentored students through end-to-end analytics projects, from data cleaning to stakeholder presentation",
       "Bridged the gap between statistical theory and practical business application",
@@ -88,7 +88,7 @@ export const EXPERIENCE = [
     dept: null,
     period: "Jun 2024 – Feb 2025",
     location: "Bengaluru · Remote",
-    description: "Early-stage startup where I owned the analytics function end-to-end — from raw transaction data to dashboards the business actually made decisions from.",
+    description: "Early-stage startup where I owned the analytics function end-to-end, from raw transaction data to dashboards the business actually made decisions from.",
     bullets: [
       "Identified top-performing products from transaction data → 15% uplift in homepage conversion",
       "Automated dashboards tracking CTR, Bounce Rate, AOV → 150+ hours saved annually",
@@ -102,7 +102,7 @@ export const EXPERIENCE = [
     dept: "Mitacs Globalink Scholar",
     period: "Jun – Sep 2023",
     location: "Montreal",
-    description: "Spent a summer in Montreal building accessibility tech as a Mitacs Globalink Research Scholar — a competitive international programme drawing thousands of applicants annually. The goal: help visually impaired users interpret charts and graphics on the web.",
+    description: "Spent a summer in Montreal building accessibility tech as a Mitacs Globalink Research Scholar, a competitive international programme drawing thousands of applicants annually. The goal: help visually impaired users interpret charts and graphics on the web.",
     bullets: [
       "Selected for the Mitacs Globalink scholarship from a large international applicant pool to research at McGill's SRL Lab",
       "Built a mobile browser extension to interpret graphical content for visually impaired users",
@@ -116,7 +116,7 @@ export const EXPERIENCE = [
     dept: "Prism Programme",
     period: "Dec 2021 – Oct 2022",
     location: "Bengaluru",
-    description: "Worked on video processing research at Samsung's R&D division — building systems for stitching and rendering high field-of-view video content.",
+    description: "Worked on video processing research at Samsung's R&D division, building systems for stitching and rendering high field-of-view video content.",
     bullets: [
       "Engineered a video frame stitching system to expand field-of-view for event-based content",
       "Built an interactive player for panning and rendering viewports across stitched frames",
@@ -146,7 +146,7 @@ export const PROJECTS = [
     status: "Complete",
     category: "LLM Observability · AI Evaluation",
     description: "An observability layer for LLM agents. An @observe decorator wraps each agent call and streams a trace to an ingestion service, with no change to the agent's own code. An LLM-as-judge auditor then pulls out every factual claim the agent made and scores each one twice, separately: confidence, meaning how assertively it was stated, and accuracy, measured against the yfinance data the agent actually retrieved. A Next.js dashboard renders sessions and a per-trace claim breakdown.",
-    challenge: "Averaging hides the thing that matters. An agent that gets nine claims right and states the tenth one — wrong — with complete confidence scores well on any mean, and it is the tenth claim that costs someone money. Grading a response as a whole could never surface it.",
+    challenge: "Averaging hides the thing that matters. An agent that gets nine claims right and states the tenth one, which is wrong, with complete confidence scores well on any mean, and it is the tenth claim that costs someone money. Grading a response as a whole could never surface it.",
     outcome: "Confidence and accuracy sit on separate axes, which makes a danger zone definable: confidence above 0.7 with accuracy below 0.4. A single claim landing there returns a BLOCK verdict for the whole response, so one confident unsupported claim stops it instead of being averaged away against the correct ones.",
     tags: ["Python", "Next.js", "React", "TypeScript", "LLM-as-judge", "AI Evaluation", "Observability"],
     link: "https://github.com/21satvik/panopticon",
@@ -159,9 +159,9 @@ export const PROJECTS = [
     year: "2026",
     status: "Complete",
     category: "Agentic AI · Data Engineering",
-    description: "A hotel Revenue Manager agent built on LangChain Deep Agents over a Postgres reservation book. It answers a GM's commercial questions — on-the-books revenue, segment and channel mix, booking pace, cancellations, point-in-time snapshots — in plain English, like a morning commercial briefing. Every figure comes from five typed, tested tools that read semantic SQL views, never raw tables. The full agent surface is there: eight on-demand skills, a quarantined sub-agent, a human-in-the-loop approval gate, multi-turn memory, an MCP server exposing the same tools, and a FastAPI chat UI that streams each tool and skill call live.",
+    description: "A hotel Revenue Manager agent built on LangChain Deep Agents over a Postgres reservation book. It answers a GM's commercial questions (on-the-books revenue, segment and channel mix, booking pace, cancellations, point-in-time snapshots) in plain English, like a morning commercial briefing. Every figure comes from five typed, tested tools that read semantic SQL views, never raw tables. The full agent surface is there: eight on-demand skills, a quarantined sub-agent, a human-in-the-loop approval gate, multi-turn memory, an MCP server exposing the same tools, and a FastAPI chat UI that streams each tool and skill call live.",
     challenge: "Ask a chatbot for August revenue and it gives you a confident, plausible, possibly wrong number. For a GM making pricing calls, a hallucinated figure is worse than no answer. The numbers could not be left to the model improvising SQL.",
-    outcome: "Correctness lives in code, not the prompt. Grain (reservations vs stay-rows vs room-nights), default filters, and date logic are enforced in a tested tool layer with no run_sql — covered by 37 tests. Five tools, eight skills, an MCP server, and a live-streaming UI; swap the model and the tone changes, not the numbers.",
+    outcome: "Correctness lives in code, not the prompt. Grain (reservations vs stay-rows vs room-nights), default filters, and date logic are enforced in a tested tool layer with no run_sql, covered by 37 tests. Five tools, eight skills, an MCP server, and a live-streaming UI; swap the model and the tone changes, not the numbers.",
     tags: ["Python", "LangChain Deep Agents", "PostgreSQL", "MCP", "FastAPI", "Agentic AI"],
     link: "https://github.com/21satvik/revenue-manager-agent",
     linkLabel: "GitHub",
@@ -174,7 +174,7 @@ export const PROJECTS = [
     status: "Active",
     category: "Real-Time Systems · Game Engineering",
     description: "A multiplayer physics soccer game, played in the browser and as a Discord Activity. A deterministic physics engine behind a server-authoritative WebSocket game server, with accounts through Discord and Google sign-in, friends, matchmaking, tournaments, replays and in-browser video clips on a SQLite backend. It runs on separate beta and production servers with versioned releases, one-step rollback and off-site backups.",
-    challenge: "Both players move at once, so the server cannot just apply whoever arrives first. It has to collect both plans, resolve them against the same physics, and be quick enough that nobody notices they were waiting — while never letting one player's hidden plan reach the other player's client.",
+    challenge: "Both players move at once, so the server cannot just apply whoever arrives first. It has to collect both plans, resolve them against the same physics, and be quick enough that nobody notices they were waiting, while never letting one player's hidden plan reach the other player's client.",
     outcome: "766 registered players in the first five weeks. A crowded simultaneous turn resolves in about 21 ms. Move validation and per-player visibility are enforced server-side, so a hidden plan is never sent to the opponent to begin with.",
     tags: ["TypeScript", "Node.js", "WebSockets", "three.js", "SQLite", "Oracle Cloud", "Discord Activity"],
     link: "https://goroboleague.com",
@@ -213,9 +213,9 @@ export const PROJECTS = [
     year: "2026",
     status: "Complete",
     category: "Data Engineering · Civic Analytics",
-    description: "BusConnects is the first complete overhaul of Dublin's bus network — every existing route changed, 72,000 public submissions, €2.6–3.4bn in planned investment. The NTA self-reports its own KPIs. This project independently verifies them. A Python pipeline polls the TFI GTFS-R API every 60 seconds, writes to PostgreSQL on an Oracle A1 server, and runs ghost bus detection every 30 minutes across all 160 Dublin Bus and Go-Ahead routes. 1.6M+ rows collected. NTA's own December 2025 report data extracted and loaded into a structured 137-row database for cross-reference.",
+    description: "BusConnects is the first complete overhaul of Dublin's bus network: every existing route changed, 72,000 public submissions, €2.6–3.4bn in planned investment. The NTA self-reports its own KPIs. This project independently verifies them. A Python pipeline polls the TFI GTFS-R API every 60 seconds, writes to PostgreSQL on an Oracle A1 server, and runs ghost bus detection every 30 minutes across all 160 Dublin Bus and Go-Ahead routes. 1.6M+ rows collected. NTA's own December 2025 report data extracted and loaded into a structured 137-row database for cross-reference.",
     challenge: "Three S6 buses disappeared in a row at UCD Village. No alert. No cancellation notice. Just gone from the TFI app. When it kept happening, I looked into how the NTA measures punctuality. If a trip disappears from the live feed, it can't be measured as late. So I built something that could catch it.",
-    outcome: "Go-Ahead evening rush delays run 74% worse than Dublin Bus (4.04 vs 2.32 min avg). Go-Ahead buses lose TFI app visibility at 21–32% journey completion vs Dublin Bus at 45–57%. The NTA's own data shows Go-Ahead W-Orbital lost km deteriorated 165% since launch — buried in a bar chart while the press release leads with punctuality gains.",
+    outcome: "Go-Ahead evening rush delays run 74% worse than Dublin Bus (4.04 vs 2.32 min avg). Go-Ahead buses lose TFI app visibility at 21–32% journey completion vs Dublin Bus at 45–57%. The NTA's own data shows Go-Ahead W-Orbital lost km deteriorated 165% since launch, buried in a bar chart while the press release leads with punctuality gains.",
     tags: ["Python", "PostgreSQL", "GTFS-R", "Tableau", "Data Engineering", "Civic Data", "Oracle Cloud"],
     link: "https://github.com/21satvik/Busconnects-audit",
     linkLabel: "GitHub",
@@ -227,7 +227,7 @@ export const PROJECTS = [
     year: "2026",
     status: "Complete",
     category: "Decision Support · Tableau · Multi-Criteria Optimisation",
-    description: "A six-dashboard Tableau DSS for Ireland's afforestation challenge — 447,528 ha gap from the 18% national target. Built a weighted scoring engine across four dimensions (carbon, finance, ecology, resilience) with 12 user-controlled parameters. The Strategy Sankey reranks species allocations live as priorities shift. Data from the UK Woodland Carbon Code, DAFM grant schemes, and Irish Soil Information System, linked through fuzzy soil matching.",
+    description: "A six-dashboard Tableau DSS for Ireland's afforestation challenge, a 447,528 ha gap from the 18% national target. Built a weighted scoring engine across four dimensions (carbon, finance, ecology, resilience) with 12 user-controlled parameters. The Strategy Sankey reranks species allocations live as priorities shift. Data from the UK Woodland Carbon Code, DAFM grant schemes, and Irish Soil Information System, linked through fuzzy soil matching.",
     challenge: "No single species dominates every dimension. Sitka Spruce leads carbon but scores 4/15 on ecology. The DSS had to make that trade-off visible and adjustable, not hide it behind a single composite number.",
     outcome: "Equal-weight strategy favours Sessile Oak (24%) and Common Alder (22%). Shifting to carbon-first flips the ranking to Sitka Spruce. The model reveals that policy must be explicit about priorities before species allocation can be defended.",
     tags: ["Tableau", "Python", "Data Modelling", "Multi-Criteria Analysis", "ETL", "Data Visualisation"],
@@ -256,7 +256,7 @@ export const PROJECTS = [
     year: "2025",
     status: "Complete",
     category: "Predictive Analytics · Strategy",
-    description: "Built a churn prediction model and then made it actually useful — turning 84.6% model accuracy into a board-ready recommendation with €389K saved annually and 1,280% ROI.",
+    description: "Built a churn prediction model and then made it actually useful, turning 84.6% model accuracy into a board-ready recommendation with €389K saved annually and 1,280% ROI.",
     challenge: "Most churn models end at the model. This one needed to end at a decision.",
     outcome: "Month-to-month customers churn at 42% vs 2.8% for long-term. That single finding drove the entire retention strategy.",
     tags: ["Python", "XGBoost", "Scikit-learn", "Logistic Regression", "Business Impact Analysis"],
@@ -271,9 +271,9 @@ export const PROJECTS = [
     year: "2025",
     status: "Complete",
     category: "Network Optimisation · Strategy",
-    description: "A full three-phase analytics project built for board presentation. Phase 1: descriptive analysis of 4 years of demand data revealed Branch D2 was serving 95,233 customers (27% of its base) in remote districts — operational strain hiding behind good revenue numbers. Phase 2: Holt-Winters forecasting across 10 districts (avg MAPE 6.66%) identified which areas had genuine growth trajectories and which were declining. Phase 3: linear programming optimisation turned those forecasts into a concrete expansion plan — 5 branches, €1.36M investment, €220K under budget.",
-    challenge: "Justify a multi-million euro capital expenditure to a sceptical board — with data at every step, not just the conclusion.",
-    outcome: "5-branch network recommended across D8, D12, D16, D20, D24. 95,082 projected annual customers. €220K contingency maintained. D22 excluded despite pressure — forecasts showed 26% demand decline by 2028.",
+    description: "A full three-phase analytics project built for board presentation. Phase 1: descriptive analysis of 4 years of demand data revealed Branch D2 was serving 95,233 customers (27% of its base) in remote districts, operational strain hiding behind good revenue numbers. Phase 2: Holt-Winters forecasting across 10 districts (avg MAPE 6.66%) identified which areas had genuine growth trajectories and which were declining. Phase 3: linear programming optimisation turned those forecasts into a concrete expansion plan: 5 branches, €1.36M investment, €220K under budget.",
+    challenge: "Justify a multi-million euro capital expenditure to a sceptical board, with data at every step, not just the conclusion.",
+    outcome: "5-branch network recommended across D8, D12, D16, D20, D24. 95,082 projected annual customers. €220K contingency maintained. D22 excluded despite pressure: forecasts showed 26% demand decline by 2028.",
     tags: ["Python", "Holt-Winters", "Linear Programming", "Forecasting"],
     link: "/pdf/urbaneats.html",
     linkLabel: "Report",
@@ -285,8 +285,8 @@ export const PROJECTS = [
     year: "2026",
     status: "Complete",
     category: "RAG · Agentic AI",
-    description: "A RAG-powered log analyser that grounds every response in your actual infrastructure docs — runbooks, past incidents, server contacts. Four specialised agents cross-validate findings before surfacing anything. PII is redacted before any API call.",
-    challenge: "Generic AI gives generic answers. The problem was getting it to respond with your actual infrastructure — the right server, the right contact, the right runbook — not a plausible-sounding guess that wastes time during an incident.",
+    description: "A RAG-powered log analyser that grounds every response in your actual infrastructure docs: runbooks, past incidents, server contacts. Four specialised agents cross-validate findings before surfacing anything. PII is redacted before any API call.",
+    challenge: "Generic AI gives generic answers. The problem was getting it to respond with your actual infrastructure (the right server, the right contact, the right runbook), not a plausible-sounding guess that wastes time during an incident.",
     outcome: "A privacy-conscious system where 4 agents reach consensus before surfacing any finding. PII is redacted before any external API call.",
     tags: ["Python", "ChromaDB", "RAG", "Agentic AI", "GDPR"],
     link: "https://github.com/21satvik/RAG_Log_Analyzer",
@@ -300,28 +300,28 @@ export const ACCESSIBILITY = {
   opening: "I didn't set out to specialise in accessibility. But two projects brought me there, and both times I found myself more invested than I expected.",
   projects: [
     {
-      name: "IMAGE Project — McGill University",
+      name: "IMAGE Project · McGill University",
       year: "2023",
       location: "Montreal, Canada",
       logo: "/images/mcgill.jpeg",
       siteUrl: "https://image.a11y.mcgill.ca/",
       sampleImg: "https://image.a11y.mcgill.ca/images/home/sample-rendering.jpg",
-      body: "The IMAGE Project (Internet Multimodal Access to Graphical Exploration) is published, multi-year funded research at McGill's Shared Reality Lab — built to help blind and low-vision users interpret photographs, charts, and maps on the web through spatial audio and haptic feedback. As a Mitacs Globalink Scholar, I ported their Chrome extension to iOS Safari, integrating voice assistant, haptic, and multi-sensory feedback so it worked on mobile for the first time. The project is open source, ACM-published, and partnered with the Canadian Council of the Blind.",
+      body: "The IMAGE Project (Internet Multimodal Access to Graphical Exploration) is published, multi-year funded research at McGill's Shared Reality Lab, built to help blind and low-vision users interpret photographs, charts, and maps on the web through spatial audio and haptic feedback. As a Mitacs Globalink Scholar, I ported their Chrome extension to iOS Safari, integrating voice assistant, haptic, and multi-sensory feedback so it worked on mobile for the first time. The project is open source, ACM-published, and partnered with the Canadian Council of the Blind.",
       quote: "Satvik successfully converted the existing IMAGE project Chrome extension to create a prototype that works on Safari, including iOS. Even after his internship officially ended, he continued to assist with documentation and testing. I appreciated his dedication, and his ability to make progress with limited oversight.",
-      quoteAuthor: "Jeffrey Blum, Mentor — McGill SRL Lab · Mitacs 2023",
+      quoteAuthor: "Jeffrey Blum, Mentor, McGill SRL Lab · Mitacs 2023",
     },
     {
-      name: "enAble — Accessibility Mapping App",
+      name: "enAble · Accessibility Mapping App",
       year: "2022",
       location: "Chennai, India",
       logo: "/images/srm.jpeg",
       archUrl: "https://github.com/AishwaryaPai20/ultron/raw/main/assets/videos/assiting%20tool.gif",
-      body: "Finding out whether a building has a ramp, an accessible toilet, or Braille signage shouldn't require a phone call or a wasted journey. That's the problem enAble was built to solve.\n\nThe app is a centralised platform for storing and sharing accessibility information about physical spaces — offices, schools, public buildings, marketplaces. Users can search for locations, see exactly what accessibility features are available, and get voice-guided directions to navigate there. Submissions are community-driven, so the information grows over time.\n\nBuilt in 48 hours with Flutter, Firebase, and Mapbox — mobile app, Firebase authentication, real-time Firestore data, and a companion React web portal, all shipped within the window. Placed 1st Runner-up at Ultron 5.0, SRMIST.",
+      body: "Finding out whether a building has a ramp, an accessible toilet, or Braille signage shouldn't require a phone call or a wasted journey. That's the problem enAble was built to solve.\n\nThe app is a centralised platform for storing and sharing accessibility information about physical spaces: offices, schools, public buildings, marketplaces. Users can search for locations, see exactly what accessibility features are available, and get voice-guided directions to navigate there. Submissions are community-driven, so the information grows over time.\n\nBuilt in 48 hours with Flutter, Firebase, and Mapbox: mobile app, Firebase authentication, real-time Firestore data, and a companion React web portal, all shipped within the window. Placed 1st Runner-up at Ultron 5.0, SRMIST.",
       quote: null,
       quoteAuthor: null,
     },
   ],
-  closing: "These two projects aren't the core of what I do professionally. But they shaped how I think about who gets to use the things we build — and that thinking shows up in everything else.",
+  closing: "These two projects aren't the core of what I do professionally. But they shaped how I think about who gets to use the things we build, and that thinking shows up in everything else.",
 };
 
 export const SKILLS = {
@@ -340,7 +340,7 @@ export const EDUCATION = [
     period: "Sep 2025 – Sep 2026",
     grade: "3.87 GPA",
     honour: "1st Class Honours",
-    highlights: ["Statistical Methods — A+", "Optimisation in Business — A", "Programming for Analytics — A"],
+    highlights: ["Statistical Methods: A+", "Optimisation in Business: A", "Programming for Analytics: A"],
     note: "Top of cohort.",
   },
   {
@@ -373,7 +373,7 @@ export const VOLUNTEERING = [
     org: "SRMKzilla",
     logo: "/images/srmkzilla.jpeg",
     period: "Oct 2021 – May 2023",
-    description: "Joined SRMKzilla — SRMIST's open-source Mozilla campus club — as a member and worked up to Associate Technical Lead. Led projects end-to-end, ran technical workshops on open-source contribution and web development, and mentored junior members. The role where I learned that leading a team is a different skill from building things.",
+    description: "Joined SRMKzilla, SRMIST's open-source Mozilla campus club, as a member and worked up to Associate Technical Lead. Led projects end-to-end, ran technical workshops on open-source contribution and web development, and mentored junior members. The role where I learned that leading a team is a different skill from building things.",
   },
   {
     role: "Hackathon Mentor",
@@ -382,7 +382,7 @@ export const VOLUNTEERING = [
     org: "Data Science Community SRM",
     logo: "/images/datasciencecommunitysrm.jpeg",
     period: "2022 – 2024",
-    description: "Mentored participants during Data Science Community SRM hackathons — helping teams work through problem framing, model selection, and presenting findings clearly under time pressure.",
+    description: "Mentored participants during Data Science Community SRM hackathons, helping teams work through problem framing, model selection, and presenting findings clearly under time pressure.",
   },
 ];
 
@@ -398,7 +398,7 @@ export const ACHIEVEMENTS = [
   {
     tag: "Academic",
     title: "Academic Winner · Batch of 2024",
-    description: "Recognised as a top academic performer in the BTech Computer Science graduating cohort at SRMIST — awarded at graduation for performance across four years.",
+    description: "Recognised as a top academic performer in the BTech Computer Science graduating cohort at SRMIST, awarded at graduation for performance across four years.",
     issuer: "SRM Institute of Science & Technology",
     year: "2024",
     highlight: true,
@@ -406,7 +406,7 @@ export const ACHIEVEMENTS = [
   {
     tag: "Hackathon",
     title: "1st Runner-Up · Ultron 5.0",
-    description: "Built enAble — an accessibility mapping app for buildings and public spaces — in 48 hours. Placed 1st runner-up at Ultron 5.0.",
+    description: "Built enAble, an accessibility mapping app for buildings and public spaces, in 48 hours. Placed 1st runner-up at Ultron 5.0.",
     issuer: "SRMIST Dept. of Computing Technologies",
     year: "2022",
     highlight: true,
@@ -422,7 +422,7 @@ export const ACHIEVEMENTS = [
   {
     tag: "Programme",
     title: "Amazon ML Summer School",
-    description: "Selected for Amazon's invite-only ML Summer School — covering supervised learning, deep learning, and practical NLP with Amazon scientists.",
+    description: "Selected for Amazon's invite-only ML Summer School, covering supervised learning, deep learning, and practical NLP with Amazon scientists.",
     issuer: "Amazon",
     year: "2022",
     highlight: true,

@@ -117,7 +117,7 @@ const css = `
 .ab-cta-txt { font-family: var(--serif); font-style: italic; font-size: clamp(1.4rem, 3vw, 1.9rem); color: var(--muted); line-height: 1.3; }
 .ab-cta-txt span { color: var(--text); }
 
-/* Mobile photo — hidden on desktop, shown inline on mobile */
+/* Mobile photo - hidden on desktop, shown inline on mobile */
 .ab-photo-mobile { display: none; }
 
 @media (max-width: 900px) {
@@ -183,12 +183,12 @@ const OUTSIDE = [
   {
     icon: "♟",
     title: "Chess",
-    desc: "Around 1000 on Chess.com. I play for the strategy — the need to think several moves ahead maps well to how I approach problems at work.",
+    desc: "Around 1000 on Chess.com. I play for the strategy; the need to think several moves ahead maps well to how I approach problems at work.",
   },
   {
     icon: "🎵",
     title: "Music",
-    desc: "I listen for the lyrics. Artist, genre, popularity — none of that matters as much as whether the words actually mean something.",
+    desc: "I listen for the lyrics. Artist, genre, popularity: none of that matters as much as whether the words actually mean something.",
   },
   {
     icon: "✈️",
@@ -198,7 +198,7 @@ const OUTSIDE = [
 ];
 
 export default function About() {
-  useEffect(() => { document.title = "Satvik Kumar — About"; }, []);
+  useEffect(() => { document.title = "Satvik Kumar · About"; }, []);
   return (
     <>
       <style>{css}</style>

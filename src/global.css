@@ -167,13 +167,13 @@ a { color: inherit; text-decoration: none; }
   /* Page-level contact padding */
   .contact-inner { padding: 3rem 0 !important; }
 
-  /* Big serif titles on hero pages — tighten clamp */
+  /* Big serif titles on hero pages - tighten clamp */
   .proj-title, .work-title, .impact-title, .lead-title, .contact-title {
     font-size: clamp(2.2rem, 9vw, 4rem) !important;
     line-height: 1 !important;
   }
 
-  /* Work card right panel — reduce huge padding */
+  /* Work card right panel - reduce huge padding */
   .work-card-right { padding: 1.8rem !important; }
   .work-card-left { padding: 1.5rem 1.8rem !important; }
   .work-company { font-size: 1.6rem !important; }
@@ -183,7 +183,7 @@ a { color: inherit; text-decoration: none; }
   .proj-card-left { padding: 1.2rem 1.5rem !important; }
   .proj-name { font-size: 1.4rem !important; }
 
-  /* Buttons — full width on small screens */
+  /* Buttons - full width on small screens */
   .btn-fill, .btn-line {
     width: 100%; justify-content: center;
     padding: 0.9rem 1.2rem;
@@ -225,7 +225,7 @@ a { color: inherit; text-decoration: none; }
   /* Stat row single column */
   .h-stats-row { grid-template-columns: 1fr 1fr !important; }
 
-  /* Project num column too wide at 160px — hide on tiny screens */
+  /* Project num column too wide at 160px - hide on tiny screens */
   .proj-num { font-size: 2.4rem !important; }
   .proj-cat { font-size: 0.65rem !important; }
 }

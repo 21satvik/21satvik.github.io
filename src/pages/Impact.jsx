@@ -349,7 +349,7 @@ function CertLogo({ logo, issuer }) {
 }
 
 export default function Impact() {
-  useEffect(() => { document.title = "Satvik Kumar — Impact"; }, []);
+  useEffect(() => { document.title = "Satvik Kumar · Impact"; }, []);
   const [lightbox, setLightbox] = useState(null);
 
   useEffect(() => {
@@ -463,7 +463,7 @@ export default function Impact() {
                     {p.quote && (
                       <div className="acc-quote">
                         <p className="acc-quote-text">&ldquo;{p.quote}&rdquo;</p>
-                        <span className="acc-quote-author">— {p.quoteAuthor}</span>
+                        <span className="acc-quote-author">{p.quoteAuthor}</span>
                       </div>
                     )}
                   </div>
@@ -478,7 +478,7 @@ export default function Impact() {
                 <p className="acc-closing-text">
                   These two projects aren&apos;t the core of what I do professionally. But they shaped how I think about{" "}
                   <em>who gets to use the things we build</em>
-                  {" "}— and that thinking shows up in everything else.
+                  {", "}and that thinking shows up in everything else.
                 </p>
               </div>
             </SR>

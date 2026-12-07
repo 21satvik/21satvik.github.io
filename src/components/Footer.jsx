@@ -134,7 +134,7 @@ export default function Footer() {
             {/* Brand */}
             <div className="footer-brand">
               <span className="footer-name">{SITE.name}</span>
-              <span className="footer-tagline">Data · Analytics · Strategy</span>
+              <span className="footer-tagline">AI · Engineering · Analytics</span>
             </div>
 
             {/* Nav */}
